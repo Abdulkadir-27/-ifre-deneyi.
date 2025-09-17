@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    color: gold;
+    background-color: black;
+}
+button{
+    margin: 30px auto;
+    display: block;
+    font-size: 1.9rem;
+    border-radius: 30px;
+    padding: 3px;
+    font-family: Arial, Helvetica, sans-serif; 
+    font-weight: bold;
+    background-color: gold;
+    color: black;
+    box-shadow: 0 0 30px gold;
+    border: none;
+}
+.box{
+    box-shadow: 0 0 30px gold;
+    max-width: 800px;
+    padding: 30px;
+    margin: 30px auto;
+    text-align: center;
+    border-radius: 30px;
+    animation: glow 3s infinite alternate;
+}
+@keyframes glow{
+    0%{ box-shadow: 0 0 70px gold;}
+    33%{ box-shadow: 0 0 70px blue;}
+    66%{ box-shadow: 0 0 70px red;}
+    100%{ box-shadow: 0 0 70px gold;}
+    }
+p{
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: gold; 
+    animation: g 2s infinite alternate;
+    
+}
+@keyframes g{
+ from { text-shadow: 0 0 0px gold; }
+  to { text-shadow: 0 0 30px gold; }
+}
+p.hover{
+    transform: scale(1.2);
+    transition: all 0.3s ease;
+
+}
